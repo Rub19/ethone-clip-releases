@@ -26,6 +26,18 @@
 
 <br/>
 
+<div align="center">
+  <img src="docs/readme/site.jpg" alt="Site d’Ethone Clip" width="860" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="docs/readme/valorant.jpg" alt="Un clip VALORANT" width="860" />
+</div>
+
+<br/>
+
 ## À propos
 
 Ce dépôt héberge les installateurs publics et le manifeste de mise à jour (`manifest.json`) utilisés par **Ethone Clip** pour vérifier et installer les nouvelles versions sous Windows 10 et 11.
@@ -34,6 +46,14 @@ Ce dépôt héberge les installateurs publics et le manifeste de mise à jour (`
 | :--- | :--- | :--- |
 | Site officiel | Présentation et téléchargement direct | [clip.ethone.dev](https://clip.ethone.dev) |
 | Releases GitHub | Installateurs complets, web-installers et notes de version | [Releases](https://github.com/Rub19/ethone-clip-releases/releases) |
+
+## Installer
+
+1. Ouvre la [dernière version](https://github.com/Rub19/ethone-clip-releases/releases/latest).
+2. Télécharge l’installateur et lance-le.
+3. Clip vérifie ensuite les mises à jour tout seul.
+
+<br/>
 
 <!-- ░░ FOOTER ░░ -->
 <div align="center">
